@@ -19,6 +19,16 @@ Phase 3 "done when" (none met): upstream PR or fork; pip wheel; Docker image; RE
 
 Estimate, elapsed: about 2 weeks if cloud sessions are booked promptly. Local work is about 3 days; cloud sessions are about 1 day of rental time; fix contingency is 1–3 days; release is 1–2 days.
 
+## Status update 2026-12-22
+
+- Done: T04+T05 (12N/20N/28N/40N tests + fp64 reference, `721a5a8`), T07 (upstream master still `e7706fa`), T18 + README draft (`docs/ports/fast-hadamard-transform-upstream/`), compile check (`reports/fast-hadamard-transform-build-2026-12-22.md`).
+- D1 resolved: upstream tests already use a CPU reference (scipy); no NVIDIA rental (T13 dropped).
+- D5 resolved: image pinned to `rocm/pytorch@sha256:fe66c7b7…` (torch 2.15.0+rocm10.2.0).
+- Branch pushed to fork: `Murali5/fast-hadamard-transform@rocm-rdna`.
+- Cloud run script ready: `scripts/cloud-gpu-test.sh`. Blocked on D2 (user: spending cap, rent gfx1100 + gfx942).
+- Found upstream bug: backward of 20N/28N/40N is wrong (matrices not symmetric); tests mark it xfail.
+- Skipped as low value: T02 (design doc for an existing port), T03 (covered by review), T14 (upstream benchmark exists).
+
 ## Tasks
 
 "Ready now" means it needs no GPU, no outward action, and no output from another task. Owner names match `.claude/agents/`.
