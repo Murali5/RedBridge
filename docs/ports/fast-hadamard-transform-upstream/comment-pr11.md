@@ -1,0 +1,1 @@
+Flagging related work: `<<new PR link>>` builds on #21's multi-backend plumbing to add ROCm support that also covers consumer RDNA GPUs (wave32), via a per-architecture `WARP_SIZE` instead of a CDNA-only constant. Since this PR and #21 both touch ROCm support, might be worth converging on one approach — happy to help reconcile either direction.

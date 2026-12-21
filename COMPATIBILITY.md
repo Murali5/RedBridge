@@ -2,12 +2,12 @@
 
 Status of CUDA-dependent AI repos on AMD GPUs. "Works" requires a test report in `reports/`; everything else is from checking the upstream repo.
 
-Last checked: 2026-12-21.
+Last checked: 2026-12-22.
 
 | Repo | Licence | CUDA files | AMD status | Tested GPU / ROCm | Notes |
 |---|---|---|---|---|---|
 | [Dao-AILab/causal-conv1d](https://github.com/Dao-AILab/causal-conv1d) | BSD-3 | 3 | Upstream HIP support | — | |
-| [Dao-AILab/fast-hadamard-transform](https://github.com/Dao-AILab/fast-hadamard-transform) | BSD-3 | 1 | Open unmerged PRs | MI200 (PR #11), MI300X / ROCm 7.0 (PR #21) — by PR authors | PRs [#11](https://github.com/Dao-AILab/fast-hadamard-transform/pull/11), [#21](https://github.com/Dao-AILab/fast-hadamard-transform/pull/21) both conflict with master; no consumer RDNA testing |
+| [Dao-AILab/fast-hadamard-transform](https://github.com/Dao-AILab/fast-hadamard-transform) | BSD-3 | 1 | Open unmerged PRs | MI200 (PR #11), MI300X / ROCm 7.0 (PR #21) — by PR authors | PRs [#11](https://github.com/Dao-AILab/fast-hadamard-transform/pull/11), [#21](https://github.com/Dao-AILab/fast-hadamard-transform/pull/21) both conflict with master; no consumer RDNA testing. RedBridge rebase + RDNA fix: [Murali5/fast-hadamard-transform@rocm-rdna](https://github.com/Murali5/fast-hadamard-transform/tree/rocm-rdna), compiles for gfx1100/gfx942 ([report](reports/fast-hadamard-transform-build-2026-12-22.md)), not GPU-tested yet |
 | [ashawkey/torch-ngp](https://github.com/ashawkey/torch-ngp) | MIT | 5 | None | — | Stale since 2023 |
 | [erikwijmans/Pointnet2_PyTorch](https://github.com/erikwijmans/Pointnet2_PyTorch) | Unlicense | 4 | None | — | |
 | [facebookresearch/pytorch3d](https://github.com/facebookresearch/pytorch3d) | BSD | 39 | Reported building on AMD | — | See upstream issues |

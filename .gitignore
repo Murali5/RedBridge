@@ -1,4 +1,4 @@
 .claude-flow/
-ports/
+/ports/
 .claude/proven-config.json
 .claude/.proven-config-version
